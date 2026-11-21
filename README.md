@@ -77,3 +77,4 @@ I welcome constructive review of proposed architectures, schematics, PCB layouts
 
 - [Project documentation template](docs/PROJECT_TEMPLATE.md)
 - [Design standards and review checklist](docs/DESIGN_STANDARDS.md)
+- [Portfolio roadmap](docs/PORTFOLIO_ROADMAP.md)
